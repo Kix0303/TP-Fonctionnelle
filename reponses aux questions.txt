@@ -1,0 +1,8 @@
+Questions : 
+
+- Pourquoi add est prévisible ?
+Elle dépend uniquement de ses paramètres et n’a aucun effet externe.
+
+- Pourquoi increment ne l’est pas ?
+Elle dépend et modifie une variable globale (counter). Le résultat change selon l’historique.
+
